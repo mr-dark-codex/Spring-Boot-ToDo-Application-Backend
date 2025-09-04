@@ -43,3 +43,6 @@ logs/
 ### Database ###
 *.db
 *.sqlite
+
+### Environment ###
+.env
